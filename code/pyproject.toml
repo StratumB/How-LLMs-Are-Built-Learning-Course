@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmbuild"
+version = "0.8.0"
+description = "Build a small but legitimate LLM, one curriculum module at a time."
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "matplotlib>=3.7"]
+
+[project.scripts]
+llmbuild = "llmbuild.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["llmbuild*"]
+
+[tool.pytest.ini_options]
+addopts = "-q"

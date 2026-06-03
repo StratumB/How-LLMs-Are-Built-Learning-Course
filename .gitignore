@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# ML artifacts
+artifacts/
+*.pt
+*.ckpt
+*.safetensors
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
